@@ -38,7 +38,7 @@ BluePisionは法人格を有しない任意団体であり、本サービスの�
 
 - 鳩/てぃ
 
-> - Discord UserName: `tanuki_udon_zero`
+> - Discord UserName: `tanukiudon_zero`
 > - Twitter: [TanukiUdon_ZERO](https://x.com/TanukiUdon_ZERO)
 > - GitHub: [TanukiUdon-ZERO](https://github.com/TanukiUdon-ZERO)
 > - Bluesky: [tanuki-udon-zero](https://bsky.app/profile/tanuki-udon-zero.bsky.social)
@@ -121,5 +121,5 @@ Discordの[サービス利用規約](https://support.discord.com/hc/ja/sections/
 
 ---
 
-- 最終更新日: 2026/06/20
+- 最終更新日: 2026/12/18
 - ※この規約は随時更新されます。
