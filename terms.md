@@ -47,15 +47,15 @@ BluePisionは法人格を有しない任意団体であり、本サービスの�
 
 > - Bluesky: [tanuki-udon-zero](https://bsky.app/profile/tanuki-udon-zero.bsky.social)
 
-> - Fiicen: [Tanuki_Udon_ZERO](https://fiicen.jp/)
+> - Fiicen: [Tanuki_Udon_ZERO](https://fiicen.jp/field/Tanuki_Udon_ZERO)
 
-> - Karotter: [TanukiUdon_ZERO](https://karotter.jp/)
+> - Karotter: [TanukiUdon_ZERO](https://karotter.jp/profile/TanukiUdon_ZERO)
 
 ## 3. 当サービスの利用条件/禁止事項
 
 ### **利用条件**
 
-Discordの[サービス利用規約](https://support.discord.com/hc/ja/articles/115001386042)および[コミュニティガイドライン](https://discord.com/guidelines)を確認し、同意すること
+Discordの[サービス利用規約](https://discord.com/terms)および[コミュニティガイドライン](https://discord.com/guidelines)を確認し、同意すること
 
 本規約を確認し、同意すること
 
